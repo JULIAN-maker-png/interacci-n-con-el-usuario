@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Día 2 JS</title>
+</head>
+<body>
+
+  <h1 id="titulo">Escribe tu nombre 👇</h1>
+
+  <input type="text" id="nombre" placeholder="Tu nombre">
+
+  <button onclick="saludar()">
+    Saludar
+  </button>
+
+  <script>
+    function saludar() {
+      let nombre = document.getElementById("nombre").value;
+        let titulo = document.getElementById("titulo");
+      
+        if (nombre === "Julian") { 
+        titulo.innerText = "Hola jefe 😎";
+      } else if (nombre === "") {
+          titulo.innerText = "Escribe algo primero 😠";
+    } else {
+        titulo.innerText = "Hola usuario " + nombre;
+    }
+    if (nombre.length > 0) {
+        if (nombre.length % 2 === 0) {
+        titulo.style.color = "blue";
+        document.body.style.backgroundColor = "lightgray";
+    } else {
+      titulo.style.color = "purple";
+      document.body.style.backgroundColor = "yellow";
+    }
+        }
+    }
+  </script>
+
+</body>
+</html>
